@@ -6,6 +6,9 @@ plugins {
 android {
     namespace = "com.admb.gafurzy.sharedpreferencesexample"
     compileSdk = 36
+    buildFeatures {
+        viewBinding = true
+    }
     defaultConfig {
         applicationId = "com.admb.gafurzy.sharedpreferencesexample"
         minSdk = 24
@@ -15,9 +18,7 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-    buildFeatures {
-        viewBinding = true
-    }
+
 
     buildTypes {
         release {
